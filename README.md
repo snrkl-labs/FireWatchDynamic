@@ -34,6 +34,8 @@ Download from the [latest release](../../releases/latest) and open the file with
 
 You can install both. If asked, allow Location. Weather needs a weather location set in the Pebble app.
 
+Both are also on the Pebble appstore: [BigFireWatch Dynamic](https://apps.repebble.com/bigfirewatch-dynamic_bebba97cf158462aa7db80f5) and [BigBeachWatch Dynamic](https://apps.repebble.com/8648c48d3ba747b1a3441048).
+
 Pebble Time 2 only for now. If you'd like it on another Pebble model, open an issue: I will build it if you agree to test it!
 
 ## Building
