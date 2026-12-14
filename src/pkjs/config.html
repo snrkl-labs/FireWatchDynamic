@@ -16,11 +16,39 @@
   .row { display: flex; align-items: center; justify-content: space-between; gap: 10px; font-size: 17px; padding: 8px 0; }
   .hint { color: #666; font-size: 14px; margin: -2px 0 4px; }
   .disabled { opacity: 0.45; }
+  .sub { margin-left: 24px; }
   #state { position: sticky; bottom: 0; background: #fff; color: #666; font-size: 14px; padding: 10px 0; }
 </style>
 </head>
 <body>
-<h1>BigFireWatch Dynamic Settings</h1>
+<h1 id="title">BigFireWatch Dynamic Settings</h1>
+
+<h2>Scene</h2>
+<div class="row" id="scene_row">Scene
+  <select id="scene_set">
+    <option value="0">FireWatch</option>
+    <option value="1">BeachWatch</option>
+  </select>
+</div>
+<label><input type="checkbox" id="carousel"> Carousel</label>
+<div class="hint">Cycles every time of day and weather, 3 s each, backlight on. Flick your wrist for the next scene. Off: the normal face.</div>
+<label class="sub" id="carousel_tests_row"><input type="checkbox" id="carousel_tests"> Include status tests</label>
+<div class="hint sub">Each scene also runs the status tests: the smoke (palms) on with a green, red and blinking blue light, then off; 7 s each.</div>
+
+<h2>Weather</h2>
+<div class="row">Temperature shows
+  <select id="temp_feels">
+    <option value="1">Feels like</option>
+    <option value="0">Actual</option>
+  </select>
+</div>
+
+<h2>Complications</h2>
+<label><input type="checkbox" id="show_temperature"> Show temperature</label>
+<label><input type="checkbox" id="show_steps"> Show steps</label>
+<label><input type="checkbox" id="show_heart_rate"> Show heart rate</label>
+<label><input type="checkbox" id="show_battery"> Show battery</label>
+<div class="hint">The ones you keep get bigger: three, two or one fill the same space.</div>
 
 <h2>Time and date</h2>
 <div class="row">Type style
@@ -33,14 +61,15 @@
   </select>
 </div>
 
-<h2>Tower</h2>
-<label><input type="checkbox" id="smoke_bt"> Smoke shows Bluetooth</label>
+<h2 id="tower_h">Tower (BeachWatch: palms in place of the smoke)</h2>
+<label><input type="checkbox" id="smoke_bt"> <span id="smoke_lbl">Smoke shows Bluetooth</span></label>
 <div class="hint">Smoke while the phone is connected. Off: smoke is always shown.</div>
 <label><input type="checkbox" id="light_battery"> Light shows battery</label>
 <div class="hint">Blue while charging, green at or above the low level, red below. Off: the light is always red.</div>
 <div class="row" id="low_row">Low battery level
   <select id="light_low_pct"></select>
 </div>
+
 
 <div id="state">Connecting…</div>
 
@@ -55,6 +84,15 @@
 
   function render() {
     document.getElementById('type_style').value = String(settings.type_style);
+    document.getElementById('scene_set').value = String(settings.scene_set || 0);
+    document.getElementById('carousel').checked = !!settings.carousel;
+    var ct = document.getElementById('carousel_tests');
+    ct.checked = !!settings.carousel_tests; ct.disabled = !settings.carousel;
+    document.getElementById('carousel_tests_row').className = settings.carousel ? 'sub' : 'sub disabled';
+    document.getElementById('temp_feels').value = settings.temp_feels ? '1' : '0';
+    ['show_temperature', 'show_steps', 'show_heart_rate', 'show_battery'].forEach(function (k) {
+      document.getElementById(k).checked = settings[k] !== false;
+    });
     document.getElementById('smoke_bt').checked = !!settings.smoke_bt;
     document.getElementById('light_battery').checked = !!settings.light_battery;
     low.value = String(settings.light_low_pct);
@@ -65,6 +103,13 @@
 
   function onChange() {
     settings.type_style = Number(document.getElementById('type_style').value);
+    settings.scene_set = Number(document.getElementById('scene_set').value);
+    settings.carousel = document.getElementById('carousel').checked;
+    settings.carousel_tests = document.getElementById('carousel_tests').checked;
+    settings.temp_feels = document.getElementById('temp_feels').value === '1';
+    ['show_temperature', 'show_steps', 'show_heart_rate', 'show_battery'].forEach(function (k) {
+      settings[k] = document.getElementById(k).checked;
+    });
     settings.smoke_bt = document.getElementById('smoke_bt').checked;
     settings.light_battery = document.getElementById('light_battery').checked;
     settings.light_low_pct = Number(low.value);
@@ -79,6 +124,17 @@
     if (e.target !== 'pkjs') return;
     Pebble.sendMessage('pkjs', { type: 'get' }).then(function (r) {
       settings = r.settings;
+      // FWD v0.06.00: one page for all three faces; only the combo has the Scene setting
+      var names = { fire: 'BigFireWatch Dynamic', beach: 'BigBeachWatch Dynamic', combo: 'BigFireWatch Dynamic Combo' };
+      var face = names[r.face] ? r.face : 'combo';
+      document.title = names[face] + ' Settings';
+      document.getElementById('title').textContent = names[face] + ' Settings';
+      if (face !== 'combo') document.getElementById('scene_row').style.display = 'none';
+      if (face === 'beach') {
+        document.getElementById('tower_h').textContent = 'Palms and light';
+        document.getElementById('smoke_lbl').textContent = 'Palms show Bluetooth';
+      }
+      if (face === 'fire') document.getElementById('tower_h').textContent = 'Tower';
       render();
       Array.prototype.forEach.call(document.querySelectorAll('input, select'), function (el) {
         el.addEventListener('change', onChange);

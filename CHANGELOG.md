@@ -4,7 +4,15 @@ Fork of FireWatch Dynamic 1.1.10 (satvikmaurya). Fork versions are `1.1.10-snrkl
 Baseline: satvikmaurya's commit `238343c` (FireWatch Dynamic 1.1.10), the parent of the first BigFireWatch Dynamic commit.
 
 ## Unreleased
-- Appstore screenshots in `store/` (Pebble Time 2, one per type style).
+
+## 1.1.10-snrkl-v0.07.00 — 2026-12-14
+Two watchfaces from one codebase (build each with `tooling/build_face.sh fire|beach`): **BigFireWatch Dynamic** (the fire-lookout tower, same UUID as before) and the new **BigBeachWatch Dynamic** (a tropical bay, its own UUID). Includes everything in v0.06.00, which was never released as a final.
+- **BigBeachWatch Dynamic:** 24 new pixel-art beach scenes (dawn, day, dusk, night × clear, partly cloudy, cloudy, rain, storm, snow), Bayer-dithered like FireWatch. Palm trees stand on the point while the phone is connected (in place of the tower smoke), and the light at the top left shows the battery: green, red when low, blinking blue while charging.
+- **Taller time:** 47 px tall digits instead of 27–31, same width, in every type style. Classic, Digital and Digital Large extend only the straight strokes, so the bars keep their thickness; Rounded Large and Rounded are stretched as a whole. The date moved 14 px down.
+- **Show temperature, Show steps, Show heart rate, Show battery** settings (all on by default). With fewer shown, the rest get bigger: three in Gothic 18 Bold, two or one in Gothic 28 Bold with the icon above (double size for one).
+- **Temperature shows** setting: Feels like (default) or Actual, from the Pebble app's built-in weather. Settings saved before this version keep Actual.
+- **Carousel** setting (off by default): shows every time of day and weather of the face in turn, 3 s each, with the backlight on; a wrist flick skips to the next scene. **Include status tests** (off by default) adds, for each scene, the smoke or palms with a green, red and blinking blue light, then off, 7 s each.
+- Appstore hero GIFs for both faces in `store/`.
 
 ## 1.1.10-snrkl-v0.05.00 — 2026-11-24
 - **Tower light blinks blue while charging:** 1 s on, 1 s off. The extra redraws only happen on the charger. With "Light shows battery" off the light stays solid red, as before.

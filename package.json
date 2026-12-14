@@ -20,7 +20,14 @@
             "TYPE_STYLE",
             "SMOKE_BT",
             "LIGHT_BATTERY",
-            "LIGHT_LOW_PCT"
+            "LIGHT_LOW_PCT",
+            "SCENE_SET",
+            "CAROUSEL",
+            "SHOW_TEMPERATURE",
+            "SHOW_STEPS",
+            "SHOW_HEART_RATE",
+            "SHOW_BATTERY",
+            "CAROUSEL_TESTS"
         ],
         "projectType": "native",
         "resources": {
@@ -303,6 +310,690 @@
                         "emery"
                     ],
                     "type": "bitmap"
+                },
+                {
+                    "file": "images/beach_scene_night_clear.png",
+                    "name": "BEACH_SCENE_NIGHT_CLEAR",
+                    "storageFormat": "png",
+                    "targetPlatforms": [
+                        "emery"
+                    ],
+                    "type": "bitmap"
+                },
+                {
+                    "file": "images/beach_scene_night_partly.png",
+                    "name": "BEACH_SCENE_NIGHT_PARTLY",
+                    "storageFormat": "png",
+                    "targetPlatforms": [
+                        "emery"
+                    ],
+                    "type": "bitmap"
+                },
+                {
+                    "file": "images/beach_scene_night_cloud.png",
+                    "name": "BEACH_SCENE_NIGHT_CLOUD",
+                    "storageFormat": "png",
+                    "targetPlatforms": [
+                        "emery"
+                    ],
+                    "type": "bitmap"
+                },
+                {
+                    "file": "images/beach_scene_night_rain.png",
+                    "name": "BEACH_SCENE_NIGHT_RAIN",
+                    "storageFormat": "png",
+                    "targetPlatforms": [
+                        "emery"
+                    ],
+                    "type": "bitmap"
+                },
+                {
+                    "file": "images/beach_scene_night_storm.png",
+                    "name": "BEACH_SCENE_NIGHT_STORM",
+                    "storageFormat": "png",
+                    "targetPlatforms": [
+                        "emery"
+                    ],
+                    "type": "bitmap"
+                },
+                {
+                    "file": "images/beach_scene_night_snow.png",
+                    "name": "BEACH_SCENE_NIGHT_SNOW",
+                    "storageFormat": "png",
+                    "targetPlatforms": [
+                        "emery"
+                    ],
+                    "type": "bitmap"
+                },
+                {
+                    "file": "images/beach_scene_dawn_clear.png",
+                    "name": "BEACH_SCENE_DAWN_CLEAR",
+                    "storageFormat": "png",
+                    "targetPlatforms": [
+                        "emery"
+                    ],
+                    "type": "bitmap"
+                },
+                {
+                    "file": "images/beach_scene_dawn_partly.png",
+                    "name": "BEACH_SCENE_DAWN_PARTLY",
+                    "storageFormat": "png",
+                    "targetPlatforms": [
+                        "emery"
+                    ],
+                    "type": "bitmap"
+                },
+                {
+                    "file": "images/beach_scene_dawn_cloud.png",
+                    "name": "BEACH_SCENE_DAWN_CLOUD",
+                    "storageFormat": "png",
+                    "targetPlatforms": [
+                        "emery"
+                    ],
+                    "type": "bitmap"
+                },
+                {
+                    "file": "images/beach_scene_dawn_rain.png",
+                    "name": "BEACH_SCENE_DAWN_RAIN",
+                    "storageFormat": "png",
+                    "targetPlatforms": [
+                        "emery"
+                    ],
+                    "type": "bitmap"
+                },
+                {
+                    "file": "images/beach_scene_dawn_storm.png",
+                    "name": "BEACH_SCENE_DAWN_STORM",
+                    "storageFormat": "png",
+                    "targetPlatforms": [
+                        "emery"
+                    ],
+                    "type": "bitmap"
+                },
+                {
+                    "file": "images/beach_scene_dawn_snow.png",
+                    "name": "BEACH_SCENE_DAWN_SNOW",
+                    "storageFormat": "png",
+                    "targetPlatforms": [
+                        "emery"
+                    ],
+                    "type": "bitmap"
+                },
+                {
+                    "file": "images/beach_scene_day_clear.png",
+                    "name": "BEACH_SCENE_DAY_CLEAR",
+                    "storageFormat": "png",
+                    "targetPlatforms": [
+                        "emery"
+                    ],
+                    "type": "bitmap"
+                },
+                {
+                    "file": "images/beach_scene_day_partly.png",
+                    "name": "BEACH_SCENE_DAY_PARTLY",
+                    "storageFormat": "png",
+                    "targetPlatforms": [
+                        "emery"
+                    ],
+                    "type": "bitmap"
+                },
+                {
+                    "file": "images/beach_scene_day_cloud.png",
+                    "name": "BEACH_SCENE_DAY_CLOUD",
+                    "storageFormat": "png",
+                    "targetPlatforms": [
+                        "emery"
+                    ],
+                    "type": "bitmap"
+                },
+                {
+                    "file": "images/beach_scene_day_rain.png",
+                    "name": "BEACH_SCENE_DAY_RAIN",
+                    "storageFormat": "png",
+                    "targetPlatforms": [
+                        "emery"
+                    ],
+                    "type": "bitmap"
+                },
+                {
+                    "file": "images/beach_scene_day_storm.png",
+                    "name": "BEACH_SCENE_DAY_STORM",
+                    "storageFormat": "png",
+                    "targetPlatforms": [
+                        "emery"
+                    ],
+                    "type": "bitmap"
+                },
+                {
+                    "file": "images/beach_scene_day_snow.png",
+                    "name": "BEACH_SCENE_DAY_SNOW",
+                    "storageFormat": "png",
+                    "targetPlatforms": [
+                        "emery"
+                    ],
+                    "type": "bitmap"
+                },
+                {
+                    "file": "images/beach_scene_dusk_clear.png",
+                    "name": "BEACH_SCENE_DUSK_CLEAR",
+                    "storageFormat": "png",
+                    "targetPlatforms": [
+                        "emery"
+                    ],
+                    "type": "bitmap"
+                },
+                {
+                    "file": "images/beach_scene_dusk_partly.png",
+                    "name": "BEACH_SCENE_DUSK_PARTLY",
+                    "storageFormat": "png",
+                    "targetPlatforms": [
+                        "emery"
+                    ],
+                    "type": "bitmap"
+                },
+                {
+                    "file": "images/beach_scene_dusk_cloud.png",
+                    "name": "BEACH_SCENE_DUSK_CLOUD",
+                    "storageFormat": "png",
+                    "targetPlatforms": [
+                        "emery"
+                    ],
+                    "type": "bitmap"
+                },
+                {
+                    "file": "images/beach_scene_dusk_rain.png",
+                    "name": "BEACH_SCENE_DUSK_RAIN",
+                    "storageFormat": "png",
+                    "targetPlatforms": [
+                        "emery"
+                    ],
+                    "type": "bitmap"
+                },
+                {
+                    "file": "images/beach_scene_dusk_storm.png",
+                    "name": "BEACH_SCENE_DUSK_STORM",
+                    "storageFormat": "png",
+                    "targetPlatforms": [
+                        "emery"
+                    ],
+                    "type": "bitmap"
+                },
+                {
+                    "file": "images/beach_scene_dusk_snow.png",
+                    "name": "BEACH_SCENE_DUSK_SNOW",
+                    "storageFormat": "png",
+                    "targetPlatforms": [
+                        "emery"
+                    ],
+                    "type": "bitmap"
+                },
+                {
+                    "file": "images/beach_overlay_palms.png",
+                    "name": "BEACH_OVERLAY_PALMS",
+                    "storageFormat": "png",
+                    "targetPlatforms": [
+                        "emery"
+                    ],
+                    "type": "bitmap"
+                },
+                {
+                    "file": "images/beach_overlay_light_green.png",
+                    "name": "BEACH_OVERLAY_LIGHT_GREEN",
+                    "storageFormat": "png",
+                    "targetPlatforms": [
+                        "emery"
+                    ],
+                    "type": "bitmap"
+                },
+                {
+                    "file": "images/beach_overlay_light_blue.png",
+                    "name": "BEACH_OVERLAY_LIGHT_BLUE",
+                    "storageFormat": "png",
+                    "targetPlatforms": [
+                        "emery"
+                    ],
+                    "type": "bitmap"
+                },
+                {
+                    "file": "images/beach_overlay_light_red.png",
+                    "name": "BEACH_OVERLAY_LIGHT_RED",
+                    "storageFormat": "png",
+                    "targetPlatforms": [
+                        "emery"
+                    ],
+                    "type": "bitmap"
+                },
+                {
+                    "file": "images/beach_overlay_santa.png",
+                    "name": "BEACH_OVERLAY_SANTA",
+                    "storageFormat": "png",
+                    "targetPlatforms": [
+                        "emery"
+                    ],
+                    "type": "bitmap"
+                },
+                {
+                    "file": "images/time_leco38b_0.png",
+                    "name": "TIME_LECO38B_0",
+                    "storageFormat": "png",
+                    "targetPlatforms": [
+                        "emery"
+                    ],
+                    "type": "bitmap"
+                },
+                {
+                    "file": "images/time_leco38b_1.png",
+                    "name": "TIME_LECO38B_1",
+                    "storageFormat": "png",
+                    "targetPlatforms": [
+                        "emery"
+                    ],
+                    "type": "bitmap"
+                },
+                {
+                    "file": "images/time_leco38b_2.png",
+                    "name": "TIME_LECO38B_2",
+                    "storageFormat": "png",
+                    "targetPlatforms": [
+                        "emery"
+                    ],
+                    "type": "bitmap"
+                },
+                {
+                    "file": "images/time_leco38b_3.png",
+                    "name": "TIME_LECO38B_3",
+                    "storageFormat": "png",
+                    "targetPlatforms": [
+                        "emery"
+                    ],
+                    "type": "bitmap"
+                },
+                {
+                    "file": "images/time_leco38b_4.png",
+                    "name": "TIME_LECO38B_4",
+                    "storageFormat": "png",
+                    "targetPlatforms": [
+                        "emery"
+                    ],
+                    "type": "bitmap"
+                },
+                {
+                    "file": "images/time_leco38b_5.png",
+                    "name": "TIME_LECO38B_5",
+                    "storageFormat": "png",
+                    "targetPlatforms": [
+                        "emery"
+                    ],
+                    "type": "bitmap"
+                },
+                {
+                    "file": "images/time_leco38b_6.png",
+                    "name": "TIME_LECO38B_6",
+                    "storageFormat": "png",
+                    "targetPlatforms": [
+                        "emery"
+                    ],
+                    "type": "bitmap"
+                },
+                {
+                    "file": "images/time_leco38b_7.png",
+                    "name": "TIME_LECO38B_7",
+                    "storageFormat": "png",
+                    "targetPlatforms": [
+                        "emery"
+                    ],
+                    "type": "bitmap"
+                },
+                {
+                    "file": "images/time_leco38b_8.png",
+                    "name": "TIME_LECO38B_8",
+                    "storageFormat": "png",
+                    "targetPlatforms": [
+                        "emery"
+                    ],
+                    "type": "bitmap"
+                },
+                {
+                    "file": "images/time_leco38b_9.png",
+                    "name": "TIME_LECO38B_9",
+                    "storageFormat": "png",
+                    "targetPlatforms": [
+                        "emery"
+                    ],
+                    "type": "bitmap"
+                },
+                {
+                    "file": "images/time_leco38b_10.png",
+                    "name": "TIME_LECO38B_10",
+                    "storageFormat": "png",
+                    "targetPlatforms": [
+                        "emery"
+                    ],
+                    "type": "bitmap"
+                },
+                {
+                    "file": "images/time_leco42_0.png",
+                    "name": "TIME_LECO42_0",
+                    "storageFormat": "png",
+                    "targetPlatforms": [
+                        "emery"
+                    ],
+                    "type": "bitmap"
+                },
+                {
+                    "file": "images/time_leco42_1.png",
+                    "name": "TIME_LECO42_1",
+                    "storageFormat": "png",
+                    "targetPlatforms": [
+                        "emery"
+                    ],
+                    "type": "bitmap"
+                },
+                {
+                    "file": "images/time_leco42_2.png",
+                    "name": "TIME_LECO42_2",
+                    "storageFormat": "png",
+                    "targetPlatforms": [
+                        "emery"
+                    ],
+                    "type": "bitmap"
+                },
+                {
+                    "file": "images/time_leco42_3.png",
+                    "name": "TIME_LECO42_3",
+                    "storageFormat": "png",
+                    "targetPlatforms": [
+                        "emery"
+                    ],
+                    "type": "bitmap"
+                },
+                {
+                    "file": "images/time_leco42_4.png",
+                    "name": "TIME_LECO42_4",
+                    "storageFormat": "png",
+                    "targetPlatforms": [
+                        "emery"
+                    ],
+                    "type": "bitmap"
+                },
+                {
+                    "file": "images/time_leco42_5.png",
+                    "name": "TIME_LECO42_5",
+                    "storageFormat": "png",
+                    "targetPlatforms": [
+                        "emery"
+                    ],
+                    "type": "bitmap"
+                },
+                {
+                    "file": "images/time_leco42_6.png",
+                    "name": "TIME_LECO42_6",
+                    "storageFormat": "png",
+                    "targetPlatforms": [
+                        "emery"
+                    ],
+                    "type": "bitmap"
+                },
+                {
+                    "file": "images/time_leco42_7.png",
+                    "name": "TIME_LECO42_7",
+                    "storageFormat": "png",
+                    "targetPlatforms": [
+                        "emery"
+                    ],
+                    "type": "bitmap"
+                },
+                {
+                    "file": "images/time_leco42_8.png",
+                    "name": "TIME_LECO42_8",
+                    "storageFormat": "png",
+                    "targetPlatforms": [
+                        "emery"
+                    ],
+                    "type": "bitmap"
+                },
+                {
+                    "file": "images/time_leco42_9.png",
+                    "name": "TIME_LECO42_9",
+                    "storageFormat": "png",
+                    "targetPlatforms": [
+                        "emery"
+                    ],
+                    "type": "bitmap"
+                },
+                {
+                    "file": "images/time_leco42_10.png",
+                    "name": "TIME_LECO42_10",
+                    "storageFormat": "png",
+                    "targetPlatforms": [
+                        "emery"
+                    ],
+                    "type": "bitmap"
+                },
+                {
+                    "file": "images/time_bitham42b_0.png",
+                    "name": "TIME_BITHAM42B_0",
+                    "storageFormat": "png",
+                    "targetPlatforms": [
+                        "emery"
+                    ],
+                    "type": "bitmap"
+                },
+                {
+                    "file": "images/time_bitham42b_1.png",
+                    "name": "TIME_BITHAM42B_1",
+                    "storageFormat": "png",
+                    "targetPlatforms": [
+                        "emery"
+                    ],
+                    "type": "bitmap"
+                },
+                {
+                    "file": "images/time_bitham42b_2.png",
+                    "name": "TIME_BITHAM42B_2",
+                    "storageFormat": "png",
+                    "targetPlatforms": [
+                        "emery"
+                    ],
+                    "type": "bitmap"
+                },
+                {
+                    "file": "images/time_bitham42b_3.png",
+                    "name": "TIME_BITHAM42B_3",
+                    "storageFormat": "png",
+                    "targetPlatforms": [
+                        "emery"
+                    ],
+                    "type": "bitmap"
+                },
+                {
+                    "file": "images/time_bitham42b_4.png",
+                    "name": "TIME_BITHAM42B_4",
+                    "storageFormat": "png",
+                    "targetPlatforms": [
+                        "emery"
+                    ],
+                    "type": "bitmap"
+                },
+                {
+                    "file": "images/time_bitham42b_5.png",
+                    "name": "TIME_BITHAM42B_5",
+                    "storageFormat": "png",
+                    "targetPlatforms": [
+                        "emery"
+                    ],
+                    "type": "bitmap"
+                },
+                {
+                    "file": "images/time_bitham42b_6.png",
+                    "name": "TIME_BITHAM42B_6",
+                    "storageFormat": "png",
+                    "targetPlatforms": [
+                        "emery"
+                    ],
+                    "type": "bitmap"
+                },
+                {
+                    "file": "images/time_bitham42b_7.png",
+                    "name": "TIME_BITHAM42B_7",
+                    "storageFormat": "png",
+                    "targetPlatforms": [
+                        "emery"
+                    ],
+                    "type": "bitmap"
+                },
+                {
+                    "file": "images/time_bitham42b_8.png",
+                    "name": "TIME_BITHAM42B_8",
+                    "storageFormat": "png",
+                    "targetPlatforms": [
+                        "emery"
+                    ],
+                    "type": "bitmap"
+                },
+                {
+                    "file": "images/time_bitham42b_9.png",
+                    "name": "TIME_BITHAM42B_9",
+                    "storageFormat": "png",
+                    "targetPlatforms": [
+                        "emery"
+                    ],
+                    "type": "bitmap"
+                },
+                {
+                    "file": "images/time_bitham42b_10.png",
+                    "name": "TIME_BITHAM42B_10",
+                    "storageFormat": "png",
+                    "targetPlatforms": [
+                        "emery"
+                    ],
+                    "type": "bitmap"
+                },
+                {
+                    "file": "images/time_bitham42m_0.png",
+                    "name": "TIME_BITHAM42M_0",
+                    "storageFormat": "png",
+                    "targetPlatforms": [
+                        "emery"
+                    ],
+                    "type": "bitmap"
+                },
+                {
+                    "file": "images/time_bitham42m_1.png",
+                    "name": "TIME_BITHAM42M_1",
+                    "storageFormat": "png",
+                    "targetPlatforms": [
+                        "emery"
+                    ],
+                    "type": "bitmap"
+                },
+                {
+                    "file": "images/time_bitham42m_2.png",
+                    "name": "TIME_BITHAM42M_2",
+                    "storageFormat": "png",
+                    "targetPlatforms": [
+                        "emery"
+                    ],
+                    "type": "bitmap"
+                },
+                {
+                    "file": "images/time_bitham42m_3.png",
+                    "name": "TIME_BITHAM42M_3",
+                    "storageFormat": "png",
+                    "targetPlatforms": [
+                        "emery"
+                    ],
+                    "type": "bitmap"
+                },
+                {
+                    "file": "images/time_bitham42m_4.png",
+                    "name": "TIME_BITHAM42M_4",
+                    "storageFormat": "png",
+                    "targetPlatforms": [
+                        "emery"
+                    ],
+                    "type": "bitmap"
+                },
+                {
+                    "file": "images/time_bitham42m_5.png",
+                    "name": "TIME_BITHAM42M_5",
+                    "storageFormat": "png",
+                    "targetPlatforms": [
+                        "emery"
+                    ],
+                    "type": "bitmap"
+                },
+                {
+                    "file": "images/time_bitham42m_6.png",
+                    "name": "TIME_BITHAM42M_6",
+                    "storageFormat": "png",
+                    "targetPlatforms": [
+                        "emery"
+                    ],
+                    "type": "bitmap"
+                },
+                {
+                    "file": "images/time_bitham42m_7.png",
+                    "name": "TIME_BITHAM42M_7",
+                    "storageFormat": "png",
+                    "targetPlatforms": [
+                        "emery"
+                    ],
+                    "type": "bitmap"
+                },
+                {
+                    "file": "images/time_bitham42m_8.png",
+                    "name": "TIME_BITHAM42M_8",
+                    "storageFormat": "png",
+                    "targetPlatforms": [
+                        "emery"
+                    ],
+                    "type": "bitmap"
+                },
+                {
+                    "file": "images/time_bitham42m_9.png",
+                    "name": "TIME_BITHAM42M_9",
+                    "storageFormat": "png",
+                    "targetPlatforms": [
+                        "emery"
+                    ],
+                    "type": "bitmap"
+                },
+                {
+                    "file": "images/time_bitham42m_10.png",
+                    "name": "TIME_BITHAM42M_10",
+                    "storageFormat": "png",
+                    "targetPlatforms": [
+                        "emery"
+                    ],
+                    "type": "bitmap"
+                },
+                {
+                    "file": "images/steps_2x.png",
+                    "name": "ICON_STEPS_2X",
+                    "storageFormat": "png",
+                    "targetPlatforms": [
+                        "emery"
+                    ],
+                    "type": "bitmap"
+                },
+                {
+                    "file": "images/heart_2x.png",
+                    "name": "ICON_HEART_2X",
+                    "storageFormat": "png",
+                    "targetPlatforms": [
+                        "emery"
+                    ],
+                    "type": "bitmap"
+                },
+                {
+                    "file": "images/temp_2x.png",
+                    "name": "ICON_TEMP_2X",
+                    "storageFormat": "png",
+                    "targetPlatforms": [
+                        "emery"
+                    ],
+                    "type": "bitmap"
                 }
             ]
         },
@@ -323,5 +1014,5 @@
         },
         "configPage": "src/pkjs/config.html"
     },
-    "version": "0.05.00"
+    "version": "0.07.00"
 }

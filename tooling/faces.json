@@ -1,0 +1,5 @@
+{
+  "_comment": "Face variants read by tooling/build_face.sh.",
+  "fire":  { "uuid": "c43624ab-91bb-46ec-a627-1f8e1db8bf6f", "displayName": "BigFireWatch Dynamic",  "sets": ["fire"] },
+  "beach": { "uuid": "9252e9eb-1be9-479e-a309-3a6fb757db81", "displayName": "BigBeachWatch Dynamic", "sets": ["beach"] }
+}

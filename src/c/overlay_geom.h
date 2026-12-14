@@ -2,3 +2,6 @@
 #pragma once
 #define OVERLAY_SMOKE_RECT GRect(114, 58, 29, 18)
 #define OVERLAY_LIGHT_RECT GRect(150, 60, 13, 12)
+#define BEACH_PALMS_RECT GRect(147, 93, 49, 50)
+#define BEACH_LIGHT_RECT GRect(13, 14, 18, 18)
+#define BEACH_SANTA_RECT GRect(84, 17, 72, 29)

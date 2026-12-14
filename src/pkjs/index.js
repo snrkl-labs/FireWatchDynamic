@@ -12,6 +12,9 @@
 // FWD v0.04.00 settings (bundled settings page src/pkjs/config.html -> 'configmessage' here -> watch):
 //   7 TYPE_STYLE (1-5)  8 SMOKE_BT (0/1)  9 LIGHT_BATTERY (0/1)  10 LIGHT_LOW_PCT (10-90)
 //   (6 was TIME_FORMAT, deprecated v0.02.00; not reused)
+// FWD v0.06.00: 11 SCENE_SET (0 FireWatch, 1 BeachWatch)  12 CAROUSEL (0/1)
+// FWD v0.07.00: 13 SHOW_TEMPERATURE  14 SHOW_STEPS  15 SHOW_HEART_RATE  16 SHOW_BATTERY (0/1)  17 CAROUSEL_TESTS (0/1)
+// FWD v0.06.00: Temperature shows (settings.temp_feels) is phone-only: it picks which value goes in TEMPERATURE.
 // Stored on the phone (localStorage 'settings') for the page, and on the watch (persist) for drawing.
 
 // condition_code -> a WMO code that main.c's wmo_to_cond() maps to the intended scene.
@@ -30,16 +33,24 @@ var s_sending = false;
 var s_retries = 0;
 var s_pendingSettings = null;  // { msg, cb } for the next settings send
 
+var FACE = require('./face');  // FWD v0.06.00: fire | beach | combo (tooling/build_face.sh)
 var SETTINGS_KEY = 'settings';
-var SETTINGS_DEFAULTS = { type_style: 3, smoke_bt: true, light_battery: true, light_low_pct: 40 };  // 3 = Digital Large
+var SETTINGS_DEFAULTS = { type_style: 3, smoke_bt: true, light_battery: true, light_low_pct: 40, scene_set: 0, carousel: false, carousel_tests: false,
+                         temp_feels: true,
+                         show_temperature: true, show_steps: true, show_heart_rate: true, show_battery: true };
+// type_style 3 = Digital Large; temp_feels: feels-like by default (v0.06.00, operator 2026-12-14); show_*: v0.07.00
 function loadSettings() {
   var s = null, d = SETTINGS_DEFAULTS, out = {};
   try { s = JSON.parse(localStorage.getItem(SETTINGS_KEY)); } catch (e) { s = null; }
   for (var k in d) out[k] = (s && s[k] !== undefined) ? s[k] : d[k];
+  if (s && s.temp_feels === undefined) out.temp_feels = false;  // settings saved before v0.06.00: keep the actual temperature
   return out;
 }
 function settingsMessage(s) {
-  return { 7: s.type_style | 0, 8: s.smoke_bt ? 1 : 0, 9: s.light_battery ? 1 : 0, 10: s.light_low_pct | 0 };
+  return { 7: s.type_style | 0, 8: s.smoke_bt ? 1 : 0, 9: s.light_battery ? 1 : 0, 10: s.light_low_pct | 0,
+           11: s.scene_set | 0, 12: s.carousel ? 1 : 0,
+           13: s.show_temperature ? 1 : 0, 14: s.show_steps ? 1 : 0, 15: s.show_heart_rate ? 1 : 0, 16: s.show_battery ? 1 : 0,
+           17: s.carousel_tests ? 1 : 0 };
 }
 function queueSettings(s, cb) {
   s_pendingSettings = { msg: settingsMessage(s), cb: cb };
@@ -51,6 +62,8 @@ function prop(p, name, shape) { return p && p[name] && p[name][shape]; }
 function buildMessage() {
   if (!s_weather) return null;
   var t = prop(s_weather, 'temperature', 'numericValue');
+  var feels = prop(s_weather, 'feels_like', 'numericValue');  // FWD v0.06.00: Temperature shows
+  if (loadSettings().temp_feels && feels && typeof feels.value === 'number') t = feels;
   var srcF = t && t.unit === '°F';
   var wantF = s_unitF !== null ? s_unitF : !!srcF;
   var msg = {};
@@ -117,7 +130,7 @@ Pebble.addEventListener('ready', function () {
   });
   Pebble.subscribeToSource({
     category: 'weather', item: 'location',
-    properties: ['temperature', 'condition_code', 'sunrise', 'sunset'],
+    properties: ['temperature', 'feels_like', 'condition_code', 'sunrise', 'sunset'],
     onData: function (env) {
       var here = env.instances && env.instances[0];
       if (!here) { console.log('weather/location: no locations'); return; }
@@ -141,12 +154,13 @@ Pebble.addEventListener('appmessage', function (e) {
 // FWD v0.04.00: the bundled settings page (src/pkjs/config.html).
 Pebble.addEventListener('configmessage', function (e) {
   var msg = e.data || {};
-  if (msg.type === 'get') { e.respond({ settings: loadSettings() }); return; }
+  if (msg.type === 'get') { e.respond({ settings: loadSettings(), face: FACE }); return; }
   if (msg.type === 'set' && msg.settings) {
     var s = loadSettings();
     for (var k in SETTINGS_DEFAULTS) if (msg.settings[k] !== undefined) s[k] = msg.settings[k];
     localStorage.setItem(SETTINGS_KEY, JSON.stringify(s));
     queueSettings(s, function (ok) { e.respond({ ok: ok }); });
+    queueSend();  // the temperature may now be the other one
     return;
   }
   e.respond({ error: 'unknown type' });
