@@ -5,6 +5,9 @@ Baseline: satvikmaurya's commit `238343c` (FireWatch Dynamic 1.1.10), the parent
 
 ## Unreleased
 
+## 1.1.10-snrkl-v0.10.00 — 2026-12-20
+- **Backlight fix (both faces):** a short press of Up, Select or Down no longer switches the backlight off as the face hands over to the launcher, timeline or quick launch (seen on FW 4.48.3). The face only gives back the backlight it took for the Carousel; before, it switched the light off every time it closed.
+
 ## 1.1.10-snrkl-v0.07.00 — 2026-12-14
 Two watchfaces from one codebase (build each with `tooling/build_face.sh fire|beach`): **BigFireWatch Dynamic** (the fire-lookout tower, same UUID as before) and the new **BigBeachWatch Dynamic** (a tropical bay, its own UUID). Includes everything in v0.06.00, which was never released as a final.
 - **BigBeachWatch Dynamic:** 24 new pixel-art beach scenes (dawn, day, dusk, night × clear, partly cloudy, cloudy, rain, storm, snow), Bayer-dithered like FireWatch. Palm trees stand on the point while the phone is connected (in place of the tower smoke), and the light at the top left shows the battery: green, red when low, blinking blue while charging.

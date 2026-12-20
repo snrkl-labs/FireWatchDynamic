@@ -1014,5 +1014,5 @@
         },
         "configPage": "src/pkjs/config.html"
     },
-    "version": "0.07.00"
+    "version": "0.10.00"
 }

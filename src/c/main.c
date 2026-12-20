@@ -643,13 +643,17 @@ static void carousel_tap(AccelAxisType axis, int32_t dir) {  // next scene
   s_car_state = carousel_states() - 1;
   carousel_step(NULL);
 }
+static bool s_car_light = false;  // v0.10.00: the Carousel holds the backlight on
 static void carousel_stop(void) {
   if (s_car_timer) { app_timer_cancel(s_car_timer); s_car_timer = NULL; accel_tap_service_unsubscribe(); }
   if (s_car_lbl_timer) { app_timer_cancel(s_car_lbl_timer); s_car_lbl_timer = NULL; }
   if (s_car_blink_timer) { app_timer_cancel(s_car_blink_timer); s_car_blink_timer = NULL; }
   s_car_lbl_on = false;
   s_light_blink_on = true;
-  light_enable(false);  // back to normal backlight behaviour
+  if (s_car_light) {  // v0.10.00: only undo our own light_enable(true); light_enable(false) forces the light off,
+    s_car_light = false;  // so calling it on every stop/deinit killed the backlight on RHS button presses
+    light_enable(false);  // back to normal backlight behaviour
+  }
   if (s_car_layer) layer_mark_dirty(s_car_layer);
 }
 static void carousel_update(void) {  // after a settings change: (re)start from the first scene, or stop
@@ -658,6 +662,7 @@ static void carousel_update(void) {  // after a settings change: (re)start from 
     accel_tap_service_subscribe(carousel_tap);
     s_car_i = 0; s_car_state = 0;
     light_enable(true);  // v0.07.00-rc2: backlight on for the whole Carousel (operator)
+    s_car_light = true;
     s_car_timer = app_timer_register(carousel_ms(), carousel_step, NULL);
     carousel_show();
   }
