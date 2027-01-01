@@ -5,6 +5,9 @@ Baseline: satvikmaurya's commit `238343c` (FireWatch Dynamic 1.1.10), the parent
 
 ## Unreleased
 
+## 1.1.10-snrkl-v0.11.00-round2-test1 — 2027-01-01 (test build, branch `round2-test`)
+- **Pebble Round 2 (gabbro) test build:** both faces now also build for the round 260×260 screen (same watchfaces, same UUIDs). **Placeholder art:** the Pebble Time 2 scenes scaled to fit the circle, the edge strips mirrored; some edges (e.g. part of the sun or moon) are cut by the round screen until round art is drawn. Round layout: complications in one row across the widest part of the circle, then the time and the date, centred. The Pebble Time 2 build is unchanged.
+
 ## 1.1.10-snrkl-v0.10.00 — 2026-12-20
 - **Backlight fix (both faces):** a short press of Up, Select or Down no longer switches the backlight off as the face hands over to the launcher, timeline or quick launch (seen on FW 4.48.3). The face only gives back the backlight it took for the Carousel; before, it switched the light off every time it closed.
 

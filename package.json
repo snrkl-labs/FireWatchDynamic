@@ -37,7 +37,8 @@
                     "name": "SCENE_NIGHT_STORM",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -46,7 +47,8 @@
                     "name": "SCENE_NIGHT_RAIN",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -55,7 +57,8 @@
                     "name": "SCENE_NIGHT_SNOW",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -64,7 +67,8 @@
                     "name": "SCENE_DAWN_CLEAR",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -73,7 +77,8 @@
                     "name": "SCENE_DAWN_PARTLY",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -82,7 +87,8 @@
                     "name": "SCENE_DAWN_CLOUD",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -91,7 +97,8 @@
                     "name": "SCENE_DAWN_STORM",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -100,7 +107,8 @@
                     "name": "SCENE_DAWN_SNOW",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -109,7 +117,8 @@
                     "name": "SCENE_DUSK_CLEAR",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -118,7 +127,8 @@
                     "name": "SCENE_DUSK_PARTLY",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -127,7 +137,8 @@
                     "name": "SCENE_DUSK_CLOUD",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -136,7 +147,8 @@
                     "name": "SCENE_DUSK_STORM",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -145,7 +157,8 @@
                     "name": "SCENE_DAWN_RAIN",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -154,7 +167,8 @@
                     "name": "SCENE_DAY_CLEAR",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -163,7 +177,8 @@
                     "name": "SCENE_NIGHT_CLEAR",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -172,7 +187,8 @@
                     "name": "SCENE_NIGHT_PARTLY",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -181,7 +197,8 @@
                     "name": "SCENE_NIGHT_CLOUD",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -190,7 +207,8 @@
                     "name": "SCENE_DUSK_RAIN",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -199,7 +217,8 @@
                     "name": "SCENE_DAY_RAIN",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -208,7 +227,8 @@
                     "name": "SCENE_DAY_STORM",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -217,7 +237,8 @@
                     "name": "SCENE_DAY_SNOW",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -226,7 +247,8 @@
                     "name": "SCENE_DUSK_SNOW",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -235,7 +257,8 @@
                     "name": "SCENE_DAY_PARTLY",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -244,7 +267,8 @@
                     "name": "SCENE_DAY_CLOUD",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -253,7 +277,8 @@
                     "name": "ICON_STEPS",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -262,7 +287,8 @@
                     "name": "ICON_HEART",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -271,7 +297,8 @@
                     "name": "ICON_TEMP",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -280,7 +307,8 @@
                     "name": "OVERLAY_SMOKE",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -289,7 +317,8 @@
                     "name": "OVERLAY_LIGHT_GREEN",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -298,7 +327,8 @@
                     "name": "OVERLAY_LIGHT_BLUE",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -307,7 +337,8 @@
                     "name": "OVERLAY_LIGHT_RED",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -316,7 +347,8 @@
                     "name": "BEACH_SCENE_NIGHT_CLEAR",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -325,7 +357,8 @@
                     "name": "BEACH_SCENE_NIGHT_PARTLY",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -334,7 +367,8 @@
                     "name": "BEACH_SCENE_NIGHT_CLOUD",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -343,7 +377,8 @@
                     "name": "BEACH_SCENE_NIGHT_RAIN",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -352,7 +387,8 @@
                     "name": "BEACH_SCENE_NIGHT_STORM",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -361,7 +397,8 @@
                     "name": "BEACH_SCENE_NIGHT_SNOW",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -370,7 +407,8 @@
                     "name": "BEACH_SCENE_DAWN_CLEAR",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -379,7 +417,8 @@
                     "name": "BEACH_SCENE_DAWN_PARTLY",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -388,7 +427,8 @@
                     "name": "BEACH_SCENE_DAWN_CLOUD",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -397,7 +437,8 @@
                     "name": "BEACH_SCENE_DAWN_RAIN",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -406,7 +447,8 @@
                     "name": "BEACH_SCENE_DAWN_STORM",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -415,7 +457,8 @@
                     "name": "BEACH_SCENE_DAWN_SNOW",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -424,7 +467,8 @@
                     "name": "BEACH_SCENE_DAY_CLEAR",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -433,7 +477,8 @@
                     "name": "BEACH_SCENE_DAY_PARTLY",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -442,7 +487,8 @@
                     "name": "BEACH_SCENE_DAY_CLOUD",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -451,7 +497,8 @@
                     "name": "BEACH_SCENE_DAY_RAIN",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -460,7 +507,8 @@
                     "name": "BEACH_SCENE_DAY_STORM",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -469,7 +517,8 @@
                     "name": "BEACH_SCENE_DAY_SNOW",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -478,7 +527,8 @@
                     "name": "BEACH_SCENE_DUSK_CLEAR",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -487,7 +537,8 @@
                     "name": "BEACH_SCENE_DUSK_PARTLY",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -496,7 +547,8 @@
                     "name": "BEACH_SCENE_DUSK_CLOUD",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -505,7 +557,8 @@
                     "name": "BEACH_SCENE_DUSK_RAIN",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -514,7 +567,8 @@
                     "name": "BEACH_SCENE_DUSK_STORM",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -523,7 +577,8 @@
                     "name": "BEACH_SCENE_DUSK_SNOW",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -532,7 +587,8 @@
                     "name": "BEACH_OVERLAY_PALMS",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -541,7 +597,8 @@
                     "name": "BEACH_OVERLAY_LIGHT_GREEN",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -550,7 +607,8 @@
                     "name": "BEACH_OVERLAY_LIGHT_BLUE",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -559,7 +617,8 @@
                     "name": "BEACH_OVERLAY_LIGHT_RED",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -568,7 +627,8 @@
                     "name": "BEACH_OVERLAY_SANTA",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -577,7 +637,8 @@
                     "name": "TIME_LECO38B_0",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -586,7 +647,8 @@
                     "name": "TIME_LECO38B_1",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -595,7 +657,8 @@
                     "name": "TIME_LECO38B_2",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -604,7 +667,8 @@
                     "name": "TIME_LECO38B_3",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -613,7 +677,8 @@
                     "name": "TIME_LECO38B_4",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -622,7 +687,8 @@
                     "name": "TIME_LECO38B_5",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -631,7 +697,8 @@
                     "name": "TIME_LECO38B_6",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -640,7 +707,8 @@
                     "name": "TIME_LECO38B_7",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -649,7 +717,8 @@
                     "name": "TIME_LECO38B_8",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -658,7 +727,8 @@
                     "name": "TIME_LECO38B_9",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -667,7 +737,8 @@
                     "name": "TIME_LECO38B_10",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -676,7 +747,8 @@
                     "name": "TIME_LECO42_0",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -685,7 +757,8 @@
                     "name": "TIME_LECO42_1",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -694,7 +767,8 @@
                     "name": "TIME_LECO42_2",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -703,7 +777,8 @@
                     "name": "TIME_LECO42_3",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -712,7 +787,8 @@
                     "name": "TIME_LECO42_4",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -721,7 +797,8 @@
                     "name": "TIME_LECO42_5",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -730,7 +807,8 @@
                     "name": "TIME_LECO42_6",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -739,7 +817,8 @@
                     "name": "TIME_LECO42_7",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -748,7 +827,8 @@
                     "name": "TIME_LECO42_8",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -757,7 +837,8 @@
                     "name": "TIME_LECO42_9",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -766,7 +847,8 @@
                     "name": "TIME_LECO42_10",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -775,7 +857,8 @@
                     "name": "TIME_BITHAM42B_0",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -784,7 +867,8 @@
                     "name": "TIME_BITHAM42B_1",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -793,7 +877,8 @@
                     "name": "TIME_BITHAM42B_2",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -802,7 +887,8 @@
                     "name": "TIME_BITHAM42B_3",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -811,7 +897,8 @@
                     "name": "TIME_BITHAM42B_4",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -820,7 +907,8 @@
                     "name": "TIME_BITHAM42B_5",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -829,7 +917,8 @@
                     "name": "TIME_BITHAM42B_6",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -838,7 +927,8 @@
                     "name": "TIME_BITHAM42B_7",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -847,7 +937,8 @@
                     "name": "TIME_BITHAM42B_8",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -856,7 +947,8 @@
                     "name": "TIME_BITHAM42B_9",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -865,7 +957,8 @@
                     "name": "TIME_BITHAM42B_10",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -874,7 +967,8 @@
                     "name": "TIME_BITHAM42M_0",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -883,7 +977,8 @@
                     "name": "TIME_BITHAM42M_1",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -892,7 +987,8 @@
                     "name": "TIME_BITHAM42M_2",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -901,7 +997,8 @@
                     "name": "TIME_BITHAM42M_3",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -910,7 +1007,8 @@
                     "name": "TIME_BITHAM42M_4",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -919,7 +1017,8 @@
                     "name": "TIME_BITHAM42M_5",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -928,7 +1027,8 @@
                     "name": "TIME_BITHAM42M_6",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -937,7 +1037,8 @@
                     "name": "TIME_BITHAM42M_7",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -946,7 +1047,8 @@
                     "name": "TIME_BITHAM42M_8",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -955,7 +1057,8 @@
                     "name": "TIME_BITHAM42M_9",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -964,7 +1067,8 @@
                     "name": "TIME_BITHAM42M_10",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -973,7 +1077,8 @@
                     "name": "ICON_STEPS_2X",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -982,7 +1087,8 @@
                     "name": "ICON_HEART_2X",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 },
@@ -991,7 +1097,8 @@
                     "name": "ICON_TEMP_2X",
                     "storageFormat": "png",
                     "targetPlatforms": [
-                        "emery"
+                        "emery",
+                        "gabbro"
                     ],
                     "type": "bitmap"
                 }
@@ -999,7 +1106,8 @@
         },
         "sdkVersion": "3",
         "targetPlatforms": [
-            "emery"
+            "emery",
+            "gabbro"
         ],
         "usesPermissions": [
             {
@@ -1014,5 +1122,5 @@
         },
         "configPage": "src/pkjs/config.html"
     },
-    "version": "0.10.00"
+    "version": "0.11.00"
 }

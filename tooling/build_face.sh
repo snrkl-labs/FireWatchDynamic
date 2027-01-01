@@ -42,4 +42,4 @@ PY
   || { echo "BUILD_FACE FAIL: $FACE build"; grep -E ' error' "$S/build.log" | head -20; tail -5 "$S/build.log"; exit 1; }
 cp "$S"/build/*.pbw "$OUT"
 cp "$S/build.log" "${OUT%.pbw}.build.log"; chmod 600 "${OUT%.pbw}.build.log"
-echo "wrote $OUT ($(stat -c %s "$OUT") B, resources $(unzip -p "$OUT" emery/app_resources.pbpack | wc -c) B)"
+echo "wrote $OUT ($(stat -c %s "$OUT") B, resources emery $(unzip -p "$OUT" emery/app_resources.pbpack | wc -c) B, gabbro $(unzip -p "$OUT" gabbro/app_resources.pbpack | wc -c) B)"
